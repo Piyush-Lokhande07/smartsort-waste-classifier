@@ -43,8 +43,20 @@ def inject_styles() -> None:
             color: #0F172A;
         }
         [data-testid="stAppViewContainer"] { background-color: #F8FAFC; }
-        [data-testid="stHeader"] { background: rgba(248, 250, 252, 0.85); }
-        #MainMenu, footer { visibility: hidden; }
+        header[data-testid="stHeader"],
+        [data-testid="stHeader"],
+        [data-testid="stToolbar"],
+        [data-testid="stToolbarActions"],
+        [data-testid="stAppDeployButton"],
+        [data-testid="stDecoration"],
+        [data-testid="stStatusWidget"],
+        [data-testid="stMainMenu"],
+        #MainMenu,
+        footer {
+            display: none !important;
+            visibility: hidden !important;
+            height: 0 !important;
+        }
 
         .block-container {
             max-width: 1040px;
